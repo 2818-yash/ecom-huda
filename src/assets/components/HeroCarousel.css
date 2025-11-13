@@ -1,0 +1,37 @@
+#homeCarousel {
+  position: relative;
+  overflow: hidden;
+}
+
+#homeCarousel .carousel-item {
+  background: linear-gradient(135deg, #272727, #444);
+  color: #fff;
+  padding: 60px 0;
+  min-height: 500px;
+  transition: opacity 1s ease-in-out;
+}
+
+
+#homeCarousel img {
+  max-height: 400px;
+  object-fit: contain;
+  filter: drop-shadow(0px 8px 20px rgba(0,0,0,0.4));
+}
+
+.carousel-indicators button {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.5);
+  border: none;
+}
+
+.carousel-indicators .active {
+  background-color: #ffc107 !important;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}

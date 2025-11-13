@@ -1,0 +1,53 @@
+
+
+.site-footer {
+  background-color: #111;
+  color: #f8f9fa;
+  padding-top: 40px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.footer-logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #198754; 
+  transition: 0.3s ease;
+}
+
+.footer-social .social-link {
+  display: inline-block;
+  color: #f8f9fa;
+  font-size: 18px;
+  margin-right: 10px;
+  border: 1px solid #f8f9fa;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  line-height: 38px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.footer-social .social-link:hover {
+  background-color: #198754;
+  border-color: #198754;
+  color: #fff;
+}
+
+.footer-bottom {
+  background-color: #000;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+.footer-subscribe input {
+  color: #f8f9fa;
+}
+
+.footer-subscribe input::placeholder {
+  color: #bbb;
+}

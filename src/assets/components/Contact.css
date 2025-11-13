@@ -1,0 +1,29 @@
+#mapid {
+  border: 2px solid #198754;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+form label {
+  font-weight: 500;
+}
+
+form .form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form .btn-success {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+form .btn-success:hover {
+  background-color: #157347;
+}
+
+textarea.form-control {
+  resize: none;
+}

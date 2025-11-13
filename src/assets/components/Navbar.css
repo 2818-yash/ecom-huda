@@ -1,0 +1,73 @@
+.main-navbar {
+  background-color: lightgray;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 15px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.main-navbar.scrolled {
+  background-color: #525252;   
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #198754 !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  text-transform: capitalize;
+  padding: 10px 18px;
+  transition: color 0.25s ease, border-bottom 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #198754 !important;
+  border-bottom: 2px solid #198754;
+}
+
+.nav-icon {
+  font-size: 1.2rem;
+  color: #222 !important;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-icon:hover {
+  color: #198754 !important;
+  transform: translateY(-2px);
+}
+
+.navbar-icons .badge {
+  font-size: 0.7rem;
+  transform: translate(-20%, -30%);
+}
+
+@media (max-width: 992px) {
+  .navbar-nav { text-align: center; }
+  .navbar-nav .nav-item { margin: 8px 0; }
+  .main-navbar.scrolled { background-color: #fff; }
+}
+
+.logo{
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #265438;
+}
+
+.logo:hover {
+  color: #b89b72;
+  transition: 0.4s;
+}

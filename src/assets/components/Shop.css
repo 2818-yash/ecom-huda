@@ -1,0 +1,28 @@
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-overlay {
+  opacity: 0;
+  background: rgba(0, 0, 0, 0.4);
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .card-img-overlay {
+  opacity: 1;
+}
+
+.pagination .page-link {
+  border: none;
+  margin: 0 3px;
+}
+
+.pagination .page-link.active {
+  background-color: #198754;
+  color: #fff;
+}
